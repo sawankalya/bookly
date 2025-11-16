@@ -1,11 +1,12 @@
 import Image from "next/image";
 import { Button } from "@/components/ui/button";
+import './globals.css'
 
 const Home = () =>  {
   return (
-    <div>
-      <button>Click me</button>
-    </div>
+    <>
+      <button style={{color:'green'}}>Click me</button>
+    </>
   );
 }
 
